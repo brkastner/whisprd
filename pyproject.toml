@@ -38,7 +38,7 @@ dependencies = [
     "psutil>=5.9.5",
     "click>=8.1.7",
     "rich>=13.5.2",
-    "torch==2.2.0",
+    "torch>=2.2.0",
     "dearpygui>=1.10.0",
 ]
 
@@ -52,7 +52,10 @@ dev = [
     "mypy>=1.0.0",
 ]
 cuda = [
-    "torch>=2.0.0",
+    "torch>=2.2.0",
+]
+rocm = [
+    "torch>=2.2.0",
 ]
 # GUI dependencies are provided by system packages, not pip/uv
 # gui = [
@@ -147,3 +150,4 @@ dev = [
     "pytest>=8.4.1",
     "pytest-cov>=6.2.1",
 ]
+
